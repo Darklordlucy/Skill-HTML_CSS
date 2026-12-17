@@ -8,10 +8,39 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
     <style>
+
+      .left-section {
+        display: flex;
+        align-items: center;
+       
+      }
+
+      .center-section{
+        flex: 1;
+        margin-left: 75px;
+        margin-right: 35px;
+        max-width: 500px;
+        flex-direction: row;
+        display: flex;
+
+      }
+
+      .right-section {
+        background-color: lightcoral;
+        width: 200px;
+      }
+
+      body {
+        margin: 0px;
+      }
       p {
         font-family: Roboto, Arial;
         margin-top: 0;
         margin-bottom: 0;
+      }
+
+      .header{
+        height: 60px;
       }
 
       .thumbnail {
@@ -60,18 +89,80 @@
         column-gap: 16px;
         row-gap: 40px;
       }
+      
+      .hamburger {
+        margin-left: 20px;
+        width: 20px;
+        height:20px;
+
+        
+      }
+
+      .youtube-logo {
+        margin-left: 20px;
+        width: 80px;
+        height: 55px;
+        
+
+         
+      }
+      .search-button {
+        height: 40px;
+        width: 60px;
+        border-radius: 0%;
+        border-color: gray;
+        border-style: solid;
+         background-color: rgb(252, 248, 248);
+
+      }
+
+      .voice-button{
+        height: 40px;
+        width: 40px;
+        margin-left: 15px;
+        border-radius: 50%;
+        border-style: none;
+        background-color: rgb(252, 248, 248);
+
+
+      }
+
+      .search-bar::placeholder {
+        font-family: roboto, arial;
+        font-size: 16px;
+
+      }
+
+      .search-icon {
+        height: 20px;
+        width: 20px;
+      }
+
+      .voice-icon {
+        height: 20px;
+        width: 20px;
+  
+      }
+
     </style>
+
+
   </head>
   <body>
-    <div class="header" style="display: flex; flex-direction: row; justify-content: space-between;">
+    <div class="header" style="display: flex; flex-direction: row; justify-content: space-between; align-items: center;">
       <div class="left-section">
+        <img src="icons\hamburger-menu.svg" class="hamburger">
+        <img src="icons\youtube-logo.svg" class="youtube-logo">
+      </div>
 
-      </div>
       <div class="center-section">
-        <input class="search-bar" type="text" placeholder="Search" style="width: 200px;">
+      <input class="search-bar" type="text" placeholder="Search" style=" max-width: 500px; display: flex; flex: 1; padding-left: 10px;border-radius: 0%; border-right: 0px ; border-color: gray;border-style: solid;">
+      <button class="search-button"><img class="search-icon" src="icons\search.svg"></button>
+      <button class="voice-button"><img class="voice-icon" src="icons\voice-search-icon.svg"></button>
       </div>
+
       <div class="right-section">
-        
+        right sectionm 
       </div>
       
 
