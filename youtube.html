@@ -19,6 +19,7 @@
         top: 0px;
         right: 0px;
         left: 0px;
+        z-index: 1000;
         
       }
 
@@ -93,6 +94,7 @@
 
       .thumbnail-row {
         margin-bottom: 12px;
+        position: relative;
       }
 
       .video-author,
@@ -115,6 +117,14 @@
         padding-left: 90px;
         padding-bottom: 80px;
       }
+
+      @media (max-width:900px) {
+        .video-grid {
+          grid-template-columns: 1fr 1fr;
+        } 
+      }
+
+
       
       .hamburger {
         margin-left: 20px;
@@ -198,36 +208,60 @@
         padding: 20px;
         height: 25px;
         width: 25px;
+        font-size: 12px;
+        align-items: center;
+        padding-bottom: 30px;
+        padding-left: 20px;
       }
 
       .home{
         padding: 20px;
         height: 25px;
         width: 25px;
+        font-size: 12px;
+        align-items: center;
+        padding-bottom: 30px;
+        padding-left: 20px;
       }
 
       .explore{
         padding: 20px;
         height: 25px;
         width: 25px;
+        font-size: 12px;
+        align-items: center;
+        padding-bottom: 30px;
+        padding-left: 20px;
       }
 
       .subscriptions{
         padding: 20px;
         height: 25px;
         width: 25px;
+        font-size: 12px;
+        align-items: center;
+        padding-bottom: 30px;
+        padding-left: 20px;
       }
 
      .music{
-      padding: 20px;
+        padding: 20px;
         height: 25px;
         width: 25px;
+        font-size: 12px;
+        align-items: center;
+        padding-bottom: 30px;
+        padding-left: 20px;
       }
       
       .originals{
         padding: 20px;
         height: 25px;
         width: 25px;
+        font-size: 12px;
+        align-items: center;
+        padding-bottom: 30px;
+        padding-left: 20px;
       }      
       
       
@@ -237,8 +271,23 @@
         left:0;
         bottom: 0;
         background-color: white;
-        width: 80px;
-        
+        width: 80px; 
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+
+      .timestamp {
+        background-color: black;
+        color: white;
+        display: flex;
+        position: absolute;
+        bottom: 10px;
+        right: 7px;
+        padding: 3px;
+        font-weight: 500;
+        border-radius: 2px;
+        font-size: 13px;
         
       }
 
@@ -270,12 +319,12 @@
     </div>
 
     <div class="sidebar">
-      <img class="home"src="icons\home.svg">
-      <img class="explore" src="icons\explore.svg">
-      <img class="subscriptions" src="icons\subscriptions.svg">
-      <img class="originals" src="icons\originals.svg">
-      <img class="music" src="icons\youtube-music.svg">
-      <img class="library" src="icons\library.svg">
+      <div class="home"><img src="icons\home.svg">Home</div>
+      <div class="explore"><img  src="icons\explore.svg">Explore</div>
+      <div class="subscriptions"><img  src="icons\subscriptions.svg">Subscriptions</div>
+      <div class="originals"><img src="icons\originals.svg">Originals</div>
+      <div class="music"><img src="icons\youtube-music.svg">Music</div>
+      <div class="library"><img src="icons\library.svg">Library</div>
     </div>
     
 
@@ -283,6 +332,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-1.png">
+          <div class="timestamp">14.50</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -305,6 +355,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-2.png">
+        <div class="timestamp">8.22</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -327,6 +378,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-3.png">
+        <div class="timestamp">9.13</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -349,6 +401,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-4.png">
+        <div class="timestamp">22.09</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -371,6 +424,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-5.png">
+        <div class="timestamp">11.17</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -393,6 +447,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-6.png">
+        <div class="timestamp">10.13</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -414,6 +469,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-7.png">
+        <div class="timestamp">7.12</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -435,6 +491,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-8.png">
+        <div class="timestamp">13.17</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -456,6 +513,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-9.png">
+        <div class="timestamp">7.53</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -478,6 +536,7 @@
 <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-3.png">
+        <div class="timestamp">4.10</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
@@ -499,6 +558,7 @@
       <div class="video-preview">
         <div class="thumbnail-row">
           <img class="thumbnail" src="thumbnails/thumbnail-4.png">
+        <div class="timestamp">4.10</div>
         </div>
         <div class="video-info-grid">
           <div class="channel-picture">
